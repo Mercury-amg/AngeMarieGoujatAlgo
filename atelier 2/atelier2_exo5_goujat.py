@@ -1,0 +1,2 @@
+def rendudemonnaie(argent, lst):
+    
